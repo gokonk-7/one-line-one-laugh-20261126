@@ -4,3 +4,5 @@ requirements.json
 __pycache__/
 *.pyc
 /output/
+SUBMIT.md
+VARIANTS.md
