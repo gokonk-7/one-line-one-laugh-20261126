@@ -4,7 +4,8 @@
 - Deadline: 26 Nov 2026 23:10 WIB (16:10 UTC)
 - Workspace: ~/workspace/makefun-one-line-one-laugh-2/
 - Intended repo: https://github.com/gokonk-7/one-line-one-laugh-20261126 (NOT created yet — see below)
-- Local commit (verified, full 40-char sha): 6c15e5b3ebfabef5c9e36e9e426c60b89d5e36ef
+- Entry code commit: 6c15e5b3ebfabef5c9e36e9e426c60b89d5e36ef (first commit, all entry files)
+- Head commit: verify at submit time with `git rev-parse HEAD` in the workspace (this file was committed in a later commit, so its own text does not name the head sha)
 - Branch: main — 7 files, 156 insertions, author gokonk-7 <gokonk7@gmail.com>
 - Entry line (99 chars, 1 line, UTF-8, gate 1–140 OK):
   > My Roomba mapped my apartment and now knows more about my life than my therapist, and charges less.
